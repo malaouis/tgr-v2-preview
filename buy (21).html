@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Choose your edition | The Great Revelation</title>
+<link href="style.css" rel="stylesheet"/>
+<script>
+    // If the user already chose a language, send them there automatically.
+    (function () {
+      try {
+        var lang = localStorage.getItem("tgr_lang");
+        if (lang === "en") window.location.replace("en/buy.html");
+        if (lang === "fr") window.location.replace("fr/buy.html");
+      } catch (e) {}
+    })();
+  </script>
+<meta content="noindex, nofollow" name="robots"/></head>
+<body>
+<!-- Bandroll -->
+<nav style="display:flex; justify-content:center; align-items:center; gap:18px; flex-wrap:wrap;">
+<a href="en/buy.html" onclick="localStorage.setItem('tgr_lang','en')" style="display:inline-flex; align-items:center; gap:6px;">
+<img alt="English" src="https://flagcdn.com/w20/gb.png" style="height:14px;"/>
+      EN
+    </a>
+<a href="fr/buy.html" onclick="localStorage.setItem('tgr_lang','fr')" style="display:inline-flex; align-items:center; gap:6px;">
+<img alt="Français" src="https://flagcdn.com/w20/fr.png" style="height:14px;"/>
+      FR
+    </a>
+</nav>
+<!-- Hero -->
+<section class="hero" style="padding-top: 60px;">
+<h1>The Great Revelation</h1>
+<p style="max-width: 820px;">
+      Choose your language. Your preference will be remembered for next time.
+    </p>
+<div style="margin-top: 26px; display:flex; justify-content:center; gap:14px; flex-wrap:wrap;">
+<a class="buy-button" href="en/buy.html" onclick="localStorage.setItem('tgr_lang','en')" style="display:inline-flex; align-items:center; gap:8px;">
+<img alt="English" src="https://flagcdn.com/w20/gb.png" style="height:16px;"/>
+        Continue in English
+      </a>
+<a class="buy-button" href="fr/buy.html" onclick="localStorage.setItem('tgr_lang','fr')" style="display:inline-flex; align-items:center; gap:8px;">
+<img alt="Français" src="https://flagcdn.com/w20/fr.png" style="height:16px;"/>
+        Continuer en français
+      </a>
+</div>
+<p style="margin-top: 18px; font-size: 1em; opacity: 0.9;">
+      You can switch languages anytime from the bandroll on each page.
+    </p>
+</section>
+<section class="section">
+<h2 style="text-align:center;">Quick access</h2>
+<p style="text-align:center; max-width: 820px; margin: 0 auto 18px;">
+      If you were sent to the wrong language, just click EN or FR above.  
+      To reset the remembered language, use the button below.
+    </p>
+<div style="text-align:center;">
+<a class="buy-button" href="#" onclick="localStorage.removeItem('tgr_lang'); alert('Language preference cleared.'); return false;" style="background-color:#555;">
+        Reset language choice
+      </a>
+</div>
+</section>
+</body>
+</html>
